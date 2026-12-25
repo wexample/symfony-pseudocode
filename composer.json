@@ -22,6 +22,15 @@
     "symfony/framework-bundle": "^6.0",
     "phpunit/phpunit": "^13"
   },
+  "repositories": [
+    {
+      "type": "path",
+      "url": "../*",
+      "options": {
+        "symlink": true
+      }
+    }
+  ],
   "autoload": {
     "psr-4": {
       "Wexample\\SymfonyPseudocode\\": "src/"
