@@ -1,6 +1,6 @@
 # symfony_pseudocode
 
-Version: 4.0.9
+Version: 4.0.10
 
 A basic PHP package
 
