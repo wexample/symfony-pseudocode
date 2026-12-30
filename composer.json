@@ -3,7 +3,7 @@
   "description": "A basic PHP package",
   "type": "library",
   "license": "MIT",
-  "version": "4.0.11",
+  "version": "4.0.12",
   "authors": [
     {
       "name": "Wexample",
