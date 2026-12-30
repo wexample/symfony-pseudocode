@@ -4,7 +4,7 @@ domains: []
 git:
   publication_strategy: main_push
 global:
-  name: symfony_pseudocode
+  name: symfony-pseudocode
   type: app
   version: 4.0.11
 wex:
